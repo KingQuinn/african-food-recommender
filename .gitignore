@@ -1,0 +1,18 @@
+# Environments
+.env
+venv/
+african-food-recommender/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Generated indices and databases
+faiss_index/
+chroma_db/
+*.sqlite3
