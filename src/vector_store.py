@@ -1,9 +1,3 @@
-"""
-Hybrid Recipe RAG System - Uses your existing FAISS setup + adds ingredient matching
-
-This version keeps your FAISS vector store but adds the critical ingredient overlap scoring.
-"""
-
 import json
 import os
 import argparse
@@ -17,15 +11,12 @@ load_dotenv()
 
 class HybridRecipeRAG:
     """
-    Combines your FAISS semantic search with ingredient overlap scoring.
+    Combines FAISS semantic search with ingredient overlap scoring.
     """
     
     def __init__(self, recipes_file: str = "data/african_recipes.json", 
                 faiss_index: str = "faiss_index"):
-        """
-        Initialize with your existing data and FAISS index.
-        """
-        # Load recipes
+    
         with open(recipes_file, 'r', encoding='utf-8') as f:
             self.recipes = json.load(f)
         
@@ -35,7 +26,7 @@ class HybridRecipeRAG:
             faiss_index, embeddings, allow_dangerous_deserialization=True
         )
         
-        # Configure Gemini for generation using .env
+        # Configuring Gemini for generation using .env
         api_key = os.getenv("GEMINI_API_KEY")
         if api_key:
             genai.configure(api_key=api_key)
@@ -85,15 +76,12 @@ class HybridRecipeRAG:
     
     def _calculate_ingredient_overlap(self, user_ingredients: List[str], 
                                     recipe_ingredients: List[str]) -> Tuple[float, int]:
-        """
-        Calculate ingredient overlap between user input and recipe.
-        Returns: (overlap_ratio, matched_count)
-        """
+        
         # Normalize ingredients
         user_set = set(self._normalize_ingredient(ing) for ing in user_ingredients)
         recipe_set = set(self._normalize_ingredient(ing) for ing in recipe_ingredients)
         
-        # Exact matches
+        
         exact_matches = user_set.intersection(recipe_set)
         
         # Partial matches (e.g., "chicken" in "chicken breast")
@@ -114,14 +102,12 @@ class HybridRecipeRAG:
         return overlap_ratio, total_matches
     
     def retrieve_recipes(self, user_ingredients: List[str], top_k: int = 5) -> List[Dict]:
-        """
-        Hybrid retrieval: Semantic similarity + ingredient overlap.
-        """
-        # Step 1: Get semantic results from FAISS
+        
+        # Getting semantic results from FAISS
         query = f"Recipes using ingredients: {', '.join(user_ingredients)}"
         semantic_results = self.vectorstore.similarity_search_with_score(query, k=top_k * 2)
         
-        # Step 2: Score by ingredient overlap
+        # Score by ingredient overlap
         scored_recipes = []
         seen_dishes = set()
         
@@ -144,7 +130,7 @@ class HybridRecipeRAG:
             )
             
             # Hybrid score: 40% semantic + 60% overlap
-            # Note: FAISS score is distance (lower is better), so invert it
+            # FAISS score is distance (lower is better)
             # Normalize to 0-1 range (assuming max distance ~2.0)
             normalized_semantic = max(0, 1 - (semantic_score / 2.0))
             hybrid_score = (0.4 * normalized_semantic) + (0.6 * overlap_ratio)
@@ -175,9 +161,7 @@ class HybridRecipeRAG:
         return filtered[:top_k]
     
     def generate_recommendation(self, user_ingredients: List[str], top_k: int = 3) -> str:
-        """
-        Generate AI recommendation using retrieved recipes.
-        """
+        
         # Retrieve recipes
         results = self.retrieve_recipes(user_ingredients, top_k)
         
@@ -275,7 +259,7 @@ def main():
 
     args = parser.parse_args()
 
-    print("Initializing Hybrid Recipe RAG System...")
+    print("Initializing Recipe RAG System...")
     rag = HybridRecipeRAG(recipes_file=args.recipes_file, faiss_index=args.faiss_index)
 
     if args.ingredients and args.ingredients.strip():
