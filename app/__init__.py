@@ -152,7 +152,7 @@ def create_app(config: dict | None = None) -> Flask:
         max_missing = body.get("max_missing")
         if max_missing is not None and (not isinstance(max_missing, int) or not 0 <= max_missing <= 50):
             raise BadInput("'max_missing' must be a whole number between 0 and 50")
-        limit = body.get("limit", 8)
+        limit = body.get("limit", 4)
         if not isinstance(limit, int) or not 1 <= limit <= 20:
             raise BadInput("'limit' must be between 1 and 20")
         q = Query(
@@ -170,10 +170,10 @@ def create_app(config: dict | None = None) -> Flask:
         if not isinstance(body, dict):
             raise BadInput("Send a JSON object")
         ingredients = _str_list(body.get("ingredients", []), "ingredients", MAX_INGREDIENTS)
-        ids = _str_list(body.get("recipe_ids", []), "recipe_ids", 3)
+        ids = _str_list(body.get("recipe_ids", []), "recipe_ids", 4)
         recipes_by_id = recommender.by_id
         if not ids or any(i not in recipes_by_id for i in ids):
-            raise BadInput("Pick one to three recipes from the results")
+            raise BadInput("Pick one to four recipes from the results")
         names, _ = recommender.normalise(ingredients)
         chosen = [recommender.card_for(i, ingredients) for i in ids]
         try:

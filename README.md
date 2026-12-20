@@ -90,7 +90,7 @@ in `app/ingredients.py`.
 |---|---|---|---|
 | GET | `/api/health` | – | – |
 | GET | `/api/meta` | – | 120/min |
-| POST | `/api/recommend` | `{"ingredients": ["rice","tomato"], "craving": "spicy", "region": "West Africa", "course": "Main", "diet": "vegetarian", "max_missing": 3, "limit": 9}` | 30/min per IP |
+| POST | `/api/recommend` | `{"ingredients": ["rice","tomato"], "region": "West Africa", "course": "Main", "diet": "vegetarian", "max_missing": 3, "limit": 4}` | 30/min per IP |
 | POST | `/api/tips` | `{"ingredients": [...], "recipe_ids": ["id1","id2","id3"]}` | 4/min, 30/day per IP, plus `AI_DAILY_BUDGET` overall |
 
 ## Deploy for free

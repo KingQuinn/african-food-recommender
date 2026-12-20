@@ -32,7 +32,7 @@ class Query:
     course: str | None = None
     diet: str | None = None
     max_missing: int | None = None
-    limit: int = 8
+    limit: int = 4
     unknown: list[str] = field(default_factory=list)
 
 
