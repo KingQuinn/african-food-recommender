@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>African Recipe Finder: cook with what you have</title>
+    <meta name="description" content="Find African dishes you can cook with the ingredients in your kitchen. Every recipe links to its original author." />
+    <meta name="theme-color" content="#9a3412" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/static/styles.css" />
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#results">Skip to results</a>
+    <header class="hero">
+      <div class="wrap">
+        <p class="eyebrow">From Lagos to Marrakesh to Nairobi</p>
+        <h1>What can I cook <span>tonight?</span></h1>
+        <p class="lede">
+          Tell us what's in your kitchen and we'll match it against
+          <strong id="recipeCount">hundreds of</strong> African recipes, showing what you have,
+          what you can swap and what you'd need to buy.
+        </p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <form id="searchForm" class="panel" autocomplete="off" novalidate>
+        <div class="field">
+          <label for="ingredientInput">Your ingredients</label>
+          <div class="add-row">
+            <input id="ingredientInput" list="ingredientOptions" type="text" maxlength="60"
+                   placeholder="e.g. rice, tomato, chicken (press Enter after each)" aria-describedby="ingredientHelp" />
+            <button type="button" id="addButton" class="btn btn-ghost">Add</button>
+          </div>
+          <datalist id="ingredientOptions"></datalist>
+          <p id="ingredientHelp" class="help">Paste a list separated by commas to add several at once.</p>
+          <ul id="chips" class="chips" aria-label="Added ingredients"></ul>
+          <div class="quick" aria-label="Quick add">
+            <span class="help">Quick add:</span>
+            <span id="quickAdd"></span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="craving">In the mood for something? <span class="optional">optional</span></label>
+          <input id="craving" type="text" maxlength="120" placeholder="e.g. spicy soup, something fried, quick vegetarian lunch" />
+        </div>
+
+        <details class="filters">
+          <summary>Filters</summary>
+          <div class="filter-grid">
+            <label>Region <select id="region"><option value="">Anywhere</option></select></label>
+            <label>Country <select id="country"><option value="">Any country</option></select></label>
+            <label>Course <select id="course"><option value="">Any course</option></select></label>
+            <label>Diet <select id="diet"><option value="">No preference</option></select></label>
+            <label>Ingredients to buy
+              <select id="maxMissing">
+                <option value="">Any number</option>
+                <option value="0">None, cook now</option>
+                <option value="2">At most 2</option>
+                <option value="4">At most 4</option>
+                <option value="6">At most 6</option>
+              </select>
+            </label>
+          </div>
+        </details>
+
+        <div class="actions">
+          <button type="submit" id="searchButton" class="btn btn-primary">Find recipes</button>
+          <button type="button" id="clearButton" class="btn btn-link">Clear all</button>
+        </div>
+      </form>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+
+      <section id="aiBox" class="ai" hidden>
+        <div class="ai-head">
+          <div>
+            <h2>Cooking tips</h2>
+            <p class="help">AI-generated suggestions for your top matches. Double-check before you cook.</p>
+          </div>
+          <button type="button" id="tipsButton" class="btn btn-ghost">Get AI tips for the top 3</button>
+        </div>
+        <div id="aiOut" aria-live="polite"></div>
+      </section>
+
+      <section id="results" class="results" aria-label="Recipe results" tabindex="-1"></section>
+
+    </main>
+
+    <footer class="foot">
+      <div class="wrap">
+        <h2>Where the recipes come from</h2>
+        <p id="dataNote" class="help"></p>
+        <ul id="sources" class="sources"></ul>
+        <p class="help">Ingredient lists are summarised from each source. The full method stays with its author,
+          so follow the link on any card to cook it. Matching is done locally; AI tips are optional and limited per day.</p>
+      </div>
+    </footer>
+
+    <template id="cardTemplate">
+      <article class="card">
+        <header class="card-head">
+          <div>
+            <h3 class="card-title"></h3>
+            <p class="card-sub"></p>
+          </div>
+          <div class="meter" role="img">
+            <svg viewBox="0 0 36 36" aria-hidden="true"><circle class="meter-bg" cx="18" cy="18" r="15.9" /><circle class="meter-fg" cx="18" cy="18" r="15.9" /></svg>
+            <span class="meter-num"></span>
+          </div>
+        </header>
+        <p class="badges"></p>
+        <div class="groups"></div>
+        <details class="ing">
+          <summary>All ingredients</summary>
+          <ul class="ing-list"></ul>
+        </details>
+        <div class="tip" hidden></div>
+        <footer class="card-foot">
+          <a class="src-link" target="_blank" rel="noopener noreferrer"></a>
+          <p class="cite"></p>
+        </footer>
+      </article>
+    </template>
+  </body>
+</html>

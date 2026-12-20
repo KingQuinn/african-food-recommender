@@ -1,18 +1,20 @@
-# Environments
+# Secrets
 .env
-venv/
-african-food-recommender/
 
-# Python cache
+# Environments
+.venv/
+venv/
+
+# Caches
 __pycache__/
 *.pyc
+.pytest_cache/
+.cache/
 
 # OS/editor noise
 .DS_Store
 .idea/
 .vscode/
 
-# Generated indices and databases
+# Old FAISS index from the first prototype (no longer used)
 faiss_index/
-chroma_db/
-*.sqlite3
