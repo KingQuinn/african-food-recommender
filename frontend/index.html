@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>African Recipe Finder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h1>🍲 African Recipe Finder</h1>
+      <p>Discover delicious African dishes with your available ingredients</p>
+    </div>
+    <div class="container">
+      <div class="input-section">
+        <h2>What ingredients do you have?</h2>
+        <div class="input-wrapper">
+          <input
+            type="text"
+            id="ingredientInput"
+            placeholder="Enter an ingredient (e.g., rice, chicken, tomatoes)"
+          />
+          <button id="addButton" class="btn btn-add">Add</button>
+        </div>
+        <div id="ingredientsList" class="ingredients-list">
+          <div class="empty-state">No ingredients added yet</div>
+        </div>
+        <button id="searchButton" class="btn btn-search" disabled>
+          Find Recipes
+        </button>
+      </div>
+      <div id="errorMessage" class="error" style="display: none"></div>
+      <div id="loading" class="loading" style="display: none">
+        <div class="spinner"></div>
+        <p>Finding the perfect recipes for you...</p>
+      </div>
+      <div id="results" class="results" style="display: none">
+        <h2>Your Recipe Recommendations</h2>
+        <div id="recipeMatches" class="recipe-matches"></div>
+        <div id="aiRecommendation" class="ai-recommendation"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
