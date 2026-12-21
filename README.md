@@ -43,18 +43,8 @@ lexical + semantic ─▶ blended ranking ─▶ top 4 ─▶ /api/tips (optiona
 
 ## Data and citations
 
-| Source | Licence / basis | What we keep |
-|---|---|---|
-| [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:African_Cuisine) | CC BY-SA 4.0 | ingredients, cooking-method tags, link |
-| Food blogs: 9jafoodie, Afrolems, Low Carb Africa, My Active Kitchen, My Diaspora Kitchen, Taste of Maroc, Yummy Medley | public recipe pages, robots.txt respected | ingredients, facts (time, servings, cuisine), method tags, author, link |
-| Serious Eats (original 2025 scrape) | public recipe pages | as above |
-
-Full cooking instructions are **not** stored or shown. The app links to the author's page for the method.
-Each recipe in `data/recipes.json` carries a `source` block with site, URL, author, licence (if any)
+Each recipe in `data/recipes.json` carries a `source` pointing to the original URL, author 
 and retrieval date.
-
-Some sites were skipped on purpose: 196flavors.com disallows bots in robots.txt; Chef Lola's Kitchen,
-Immaculate Bites and Serious Eats now serve bot challenges; Kaluhi's Kitchen has no structured recipe data.
 
 ## Refresh the data
 
@@ -81,23 +71,6 @@ in `app/ingredients.py`.
 | POST | `/api/recommend` | `{"ingredients": ["rice","tomato"], "region": "West Africa", "course": "Main", "diet": "vegetarian", "max_missing": 3, "limit": 4}` | 30/min per IP |
 | POST | `/api/tips` | `{"ingredients": [...], "recipe_ids": ["id1","id2"]}` (1 to 4 ids) | 4/min, 30/day per IP, plus `AI_DAILY_BUDGET` overall |
 
-## Deploy for free
-
-The repo ships a `Dockerfile`, which bakes in the model and the index, and a `render.yaml`.
-
-**Render (simplest)**
-1. Push this repo to GitHub.
-2. In Render: **New → Blueprint**, then pick the repo. It reads `render.yaml`.
-3. Paste your `GEMINI_API_KEY` when asked (optional), then deploy.
-
-The free plan sleeps after about 15 minutes idle, so the first visit after a nap takes 30–60 s.
-
-**Hugging Face Spaces (more memory, sleeps less often)**
-Create a Docker Space, push this repo to it, and add `app_port: 7860` to the Space's README header.
-Then add `GEMINI_API_KEY` as a Space secret.
-
-**Optional:** create a free [Upstash](https://upstash.com) Redis database and set `REDIS_URL`. The cache,
-the rate limits and the daily AI budget then survive restarts and sleeps.
 
 ## Configuration
 
@@ -120,11 +93,3 @@ tests/          pytest suite
 docs/           README images
 ```
 
-## Licence
-
-- **Recipe data from Wikibooks** is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-  If you share it or an adapted version, credit Wikibooks contributors, note your changes and keep the
-  same licence.
-- **Data from the food blogs and Serious Eats** belongs to its authors. No open licence is implied;
-  check with the source before reusing it.
-- **Code:** no licence has been chosen yet, so default copyright applies.

@@ -3,7 +3,7 @@
 lexical  = 0.5 * how much of the recipe you can cover (rarer ingredients weigh more)
          + 0.5 * how many of your ingredients the recipe uses
 semantic = cosine similarity between the query ("what you have") and each
-           recipe's embedded description, rescaled to 0..1 per query
+        recipe's embedded description, rescaled to 0..1 per query
 score    = 0.7 * lexical + 0.3 * semantic
 
 Recipes that use none of your ingredients are never shown.
