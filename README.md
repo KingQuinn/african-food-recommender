@@ -56,31 +56,9 @@ and retrieval date.
 Some sites were skipped on purpose: 196flavors.com disallows bots in robots.txt; Chef Lola's Kitchen,
 Immaculate Bites and Serious Eats now serve bot challenges; Kaluhi's Kitchen has no structured recipe data.
 
-## Run locally
-
-Needs Python 3.12+. With [uv](https://docs.astral.sh/uv/):
-
-```bash
-uv venv .venv --python 3.12 --python-preference only-managed
-source .venv/bin/activate
-uv pip install -r requirements-dev.txt
-cp .env.example .env          # optional: add GEMINI_API_KEY for AI tips
-PORT=8000 python wsgi.py      # http://localhost:8000
-```
-
-Notes for macOS:
-- `only-managed` makes uv use its own Python. Anaconda's Python on Intel Macs can't install `onnxruntime`.
-- The default port is 5000, which AirPlay Receiver often uses, hence `PORT=8000`.
-
-The first start downloads the embedding model (about 70 MB) into `.cache/`.
-
-Run the tests:
-
-```bash
-pytest -q
-```
-
 ## Refresh the data
+
+Needs Python 3.12+ and the packages in `requirements-dev.txt`.
 
 ```bash
 python -m pipeline.scrape          # blogs (resumable, polite: ~1-2 s between requests per site)
