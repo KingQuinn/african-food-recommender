@@ -1,3 +1,15 @@
+"""Hybrid recipe retrieval: ingredient coverage (lexical) + embedding similarity (semantic).
+
+lexical  = 0.5 * how much of the recipe you can cover (rarer ingredients weigh more)
+         + 0.5 * how many of your ingredients the recipe uses
+semantic = cosine similarity between the query ("what you have" + optional craving)
+           and each recipe's embedded description, rescaled to 0..1 per query
+score    = lexical and semantic blended; a craving shifts weight towards semantic.
+
+Recipes that use none of your ingredients are only shown when you also typed a
+craving and nothing else fits.
+"""
+
 from __future__ import annotations
 
 import math
@@ -36,7 +48,7 @@ class Recommender:
         self.idf = {name: math.log(1 + n / count) for name, count in df.items()}
 
     def normalise(self, raw: list[str]) -> tuple[list[str], list[str]]:
-
+        """User text -> canonical names (deduped), plus the ones we only kept as typed."""
         names, unknown = [], []
         for text in raw:
             c = canonical(text)
@@ -98,7 +110,7 @@ class Recommender:
         return {"ingredients": names, "unrecognised": unknown, "results": results}
 
     def _cover(self, idx: int, user_core: list[str]):
-        
+        """Which recipe ingredients the user covers (have), could swap, or lacks."""
         have, swaps, missing, used = [], [], [], set()
         cover_w = total_w = 0.0
         for item in self.core[idx]:
