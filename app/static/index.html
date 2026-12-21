@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>African Recipe Finder</title>
+    <meta name="description" content="Find African dishes you can cook with the ingredients you have. Every recipe links to its original author." />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/static/styles.css" />
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="top">
+        <h1>What can I cook tonight?</h1>
+        <p class="lede">Add your ingredients. We'll find African dishes that use them.</p>
+      </header>
+
+      <form id="searchForm" autocomplete="off" novalidate>
+        <label class="sr-only" for="ingredientInput">Ingredients</label>
+        <div class="add-row">
+          <input id="ingredientInput" list="ingredientOptions" type="text" maxlength="60"
+                 placeholder="rice, tomato, chicken…" />
+          <button type="submit" id="searchButton" class="btn btn-primary">Find</button>
+        </div>
+        <datalist id="ingredientOptions"></datalist>
+        <ul id="chips" class="chips" aria-label="Added ingredients"></ul>
+
+        <details class="filters">
+          <summary>Filters</summary>
+          <div class="filter-grid">
+            <select id="region" aria-label="Region"><option value="">Any region</option></select>
+            <select id="country" aria-label="Country"><option value="">Any country</option></select>
+            <select id="course" aria-label="Course"><option value="">Any course</option></select>
+            <select id="diet" aria-label="Diet"><option value="">Any diet</option></select>
+            <select id="maxMissing" aria-label="Ingredients to buy">
+              <option value="">Any amount to buy</option>
+              <option value="0">Nothing to buy</option>
+              <option value="2">Buy at most 2</option>
+              <option value="4">Buy at most 4</option>
+            </select>
+          </div>
+        </details>
+      </form>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <section id="results" class="results" aria-label="Recipes" tabindex="-1"></section>
+
+      <div id="aiBox" class="ai" hidden>
+        <button type="button" id="tipsButton" class="btn-link">Get AI cooking tips</button>
+        <p id="aiOut" class="ai-out" aria-live="polite"></p>
+      </div>
+
+      <footer class="foot">
+        <p id="sources"></p>
+      </footer>
+    </main>
+
+    <template id="cardTemplate">
+      <article class="card">
+        <h2 class="card-title"></h2>
+        <p class="meta"></p>
+        <dl class="lists"></dl>
+        <div class="tip" hidden></div>
+        <details class="ing">
+          <summary>Ingredients</summary>
+          <ul class="ing-list"></ul>
+        </details>
+        <a class="src-link" target="_blank" rel="noopener noreferrer"></a>
+      </article>
+    </template>
+  </body>
+</html>

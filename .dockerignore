@@ -1,0 +1,10 @@
+.git
+.env
+.venv
+venv
+.cache
+faiss_index
+data/raw
+tests
+**/__pycache__
+**/.DS_Store

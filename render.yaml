@@ -1,0 +1,15 @@
+# Render Blueprint: New > Blueprint > pick this repo. Free plan sleeps after ~15 min idle.
+services:
+  - type: web
+    name: african-recipe-finder
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false        # you paste the key in the Render dashboard; it never goes in git
+      - key: AI_DAILY_BUDGET
+        value: "200"
+      - key: REDIS_URL
+        sync: false        # optional, e.g. a free Upstash Redis
