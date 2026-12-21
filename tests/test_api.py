@@ -41,8 +41,12 @@ def test_filters(client):
     assert all(len(r["missing"]) <= 2 for r in data["results"])
 
 
-def test_craving_only(client):
-    data = client.post("/api/recommend", json={"ingredients": [], "craving": "vegetarian soup"}).get_json()
+def test_needs_an_ingredient(client):
+    assert client.post("/api/recommend", json={"ingredients": []}).status_code == 400
+
+
+def test_diet_filter(client):
+    data = client.post("/api/recommend", json={"ingredients": ["beans", "onion"], "diet": "vegetarian"}).get_json()
     assert data["results"] and all("vegetarian" in r["diet"] for r in data["results"])
 
 

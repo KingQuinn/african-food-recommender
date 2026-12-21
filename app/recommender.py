@@ -2,12 +2,11 @@
 
 lexical  = 0.5 * how much of the recipe you can cover (rarer ingredients weigh more)
          + 0.5 * how many of your ingredients the recipe uses
-semantic = cosine similarity between the query ("what you have" + optional craving)
-           and each recipe's embedded description, rescaled to 0..1 per query
-score    = lexical and semantic blended; a craving shifts weight towards semantic.
+semantic = cosine similarity between the query ("what you have") and each
+           recipe's embedded description, rescaled to 0..1 per query
+score    = 0.7 * lexical + 0.3 * semantic
 
-Recipes that use none of your ingredients are only shown when you also typed a
-craving and nothing else fits.
+Recipes that use none of your ingredients are never shown.
 """
 
 from __future__ import annotations
@@ -22,11 +21,12 @@ import numpy as np
 from app.embeddings import Embedder
 from app.ingredients import canonical, is_staple, known, match
 
+SEMANTIC_WEIGHT = 0.3  # share of the final score from embedding similarity
+
 
 @dataclass
 class Query:
     ingredients: list[str]
-    craving: str = ""
     region: str | None = None
     country: str | None = None
     course: str | None = None
@@ -60,8 +60,6 @@ class Recommender:
 
     def _semantic(self, q: Query, names: list[str]) -> np.ndarray:
         text = f"African dish made with {', '.join(names)}"
-        if q.craving:
-            text = f"{q.craving}. {text}"
         sims = self.vectors @ self.embedder.embed_query(text)
         lo, hi = float(sims.min()), float(sims.max())
         return (sims - lo) / (hi - lo) if hi > lo else np.zeros_like(sims)
@@ -73,13 +71,10 @@ class Recommender:
                 and (not q.diet or q.diet in r["diet"]))
 
     def recommend(self, q: Query) -> dict:
-        if not q.diet and q.craving:
-            m = re.search(r"\b(vegan|vegetarian)\b", q.craving.lower())
-            q.diet = m.group(1) if m else None
         names, unknown = self.normalise(q.ingredients)
         user_core = [n for n in names if not is_staple(n)] or names
         semantic = self._semantic(q, names)
-        w_sem = 0.45 if q.craving else 0.3
+        w_sem = SEMANTIC_WEIGHT
 
         scored = []
         for idx, r in enumerate(self.recipes):
@@ -94,8 +89,7 @@ class Recommender:
             scored.append((score, idx, coverage, have, swaps, missing, bool(used)))
 
         scored.sort(key=lambda s: s[0], reverse=True)
-        matched = [s for s in scored if s[6]]
-        pool = matched if matched else (scored if q.craving else [])
+        pool = [s for s in scored if s[6]]  # must use at least one of your ingredients
 
         results, seen_names = [], set()
         for score, idx, coverage, have, swaps, missing, _ in pool:
@@ -130,7 +124,7 @@ class Recommender:
                 used.add(by)
             else:
                 missing.append(item)
-        # +1.5 smooths tiny recipes: covering 1 of 1 ingredient shouldn't beat 4 of 6.
+        # +1.5 smooths out tiny recipes, covering 1 of 1 ingredient shouldn't beat 4 of 6.
         return (cover_w / (total_w + 1.5) if total_w else 0.0), have, swaps, missing, used
 
     def card_for(self, recipe_id: str, ingredients: list[str]) -> dict:

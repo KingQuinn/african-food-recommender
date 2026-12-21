@@ -68,9 +68,6 @@ class CookingAssistant:
     def _budget_key(self) -> str:
         return f"ai-budget:{time.strftime('%Y-%m-%d', time.gmtime())}"
 
-    def remaining_today(self) -> int:
-        return max(0, self.daily_budget - self.cache.peek_count(self._budget_key()))
-
     def cache_key(self, ingredients: list[str], recipe_ids: list[str]) -> str:
         raw = json.dumps([PROMPT_VERSION, self.model, sorted(ingredients), recipe_ids])
         return "ai:" + hashlib.sha256(raw.encode()).hexdigest()

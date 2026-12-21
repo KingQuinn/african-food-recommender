@@ -391,8 +391,3 @@ def is_staple(name: str) -> bool:
 
 def known(name: str) -> bool:
     return name in VOCAB or name in PARENTS.values()
-
-
-def suggestions() -> list[str]:
-    """Canonical names for the UI's autocomplete."""
-    return sorted(set(VOCAB) - STAPLES)

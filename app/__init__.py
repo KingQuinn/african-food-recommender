@@ -146,9 +146,8 @@ def create_app(config: dict | None = None) -> Flask:
         if not isinstance(body, dict):
             raise BadInput("Send a JSON object like {\"ingredients\": [\"rice\", \"tomato\"]}")
         ingredients = _str_list(body.get("ingredients", []), "ingredients", MAX_INGREDIENTS)
-        craving = _opt_str(body, "craving", 120) or ""
-        if not ingredients and not craving:
-            raise BadInput("Add at least one ingredient, or describe what you feel like eating.")
+        if not ingredients:
+            raise BadInput("Add at least one ingredient.")
         max_missing = body.get("max_missing")
         if max_missing is not None and (not isinstance(max_missing, int) or not 0 <= max_missing <= 50):
             raise BadInput("'max_missing' must be a whole number between 0 and 50")
@@ -156,7 +155,7 @@ def create_app(config: dict | None = None) -> Flask:
         if not isinstance(limit, int) or not 1 <= limit <= 20:
             raise BadInput("'limit' must be between 1 and 20")
         q = Query(
-            ingredients=ingredients, craving=craving,
+            ingredients=ingredients,
             region=_opt_str(body, "region"), country=_opt_str(body, "country"),
             course=_opt_str(body, "course"), diet=_opt_str(body, "diet"),
             max_missing=max_missing, limit=limit,

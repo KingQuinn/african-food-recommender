@@ -48,10 +48,6 @@ class MemoryCache:
             self._data[key] = (expires if expires >= time.time() else time.time() + ttl, str(count))
             return count
 
-    def peek_count(self, key: str) -> int:
-        value = self.get(key)
-        return int(value) if value else 0
-
 
 class RedisCache:
     def __init__(self, url: str):
@@ -82,12 +78,6 @@ class RedisCache:
             return int(pipe.execute()[0])
         except Exception as e:
             log.warning("redis incr failed: %s", e)
-            return 0
-
-    def peek_count(self, key: str) -> int:
-        try:
-            return int(self._r.get(key) or 0)
-        except Exception:
             return 0
 
 
