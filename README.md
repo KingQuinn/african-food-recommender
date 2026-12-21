@@ -1,15 +1,20 @@
 # African Recipe Finder
 
-Tell it what's in your kitchen, and it recommends African dishes you can cook. For each dish it shows
-what you already have, what you could swap, and what you'd need to buy. Every recipe links back to
-its original author.
+Find African dishes you can cook with what's in your kitchen. A hybrid search (ingredient matching +
+embeddings) runs over 960+ cited recipes from across Africa.
 
-- **Hybrid retrieval:** ingredient-coverage scoring combined with semantic search over recipe
-  embeddings (`BAAI/bge-small-en-v1.5` via fastembed/ONNX, small enough for free hosting).
-- **About 660 recipes from 25+ countries**, cleaned into canonical ingredients, each with a citation.
-- **Optional AI cooking tips** from Gemini. They are generated only when the user asks, cached, and
-  capped per user and per day.
-- **Rate limits, input validation and a strict Content-Security-Policy.** No secrets in the repo.
+**Built with:** Flask · fastembed · ONNX Runtime · Gemini API
+
+![Searching with rice, tomato, chicken and onion shows the top 4 matching dishes](docs/screenshot.jpg)
+
+- **Top 4 dishes per search.** Each shows what you have, what you could swap and what you'd need to buy.
+- **Hybrid search:** ingredient matching combined with semantic search over recipe embeddings
+  (`BAAI/bge-small-en-v1.5`, run on ONNX, small enough for free hosting).
+- **960+ recipes from 28 countries**, cleaned into canonical ingredients. Every one is cited and links
+  to its original page.
+- **Optional AI cooking tips** from Gemini for the top 4 dishes. They are generated only on request,
+  cached, and limited per IP address and per day.
+- **Rate limits, input validation and a strict Content-Security-Policy.**
 
 ## How it works
 
@@ -18,8 +23,8 @@ data/raw/*.jsonl ──pipeline.clean──▶ data/recipes.json ──pipeline.
                                               │                                         │
                                               └──────────── app.recommender ◀───────────┘
 user ingredients ─▶ canonical names ─▶ lexical score (IDF-weighted coverage + usage)
-optional craving  ─▶ query embedding ─▶ semantic score (cosine)      ─▶ blended ranking ─▶ results
-                                                                  └─▶ /api/tips (Gemini, cached, budgeted)
+                 └▶ query embedding ─▶ semantic score (cosine similarity)
+lexical + semantic ─▶ blended ranking ─▶ top 4 ─▶ /api/tips (optional: Gemini, cached, budgeted)
 ```
 
 - `app/ingredients.py` maps messy text ("1½ lbs boneless chicken thighs, cubed", "scotch bonnets",
@@ -29,9 +34,9 @@ optional craving  ─▶ query embedding ─▶ semantic score (cosine)      ─
 - `app/recommender.py` scores each recipe:
   - **lexical** = 0.5 × how much of the recipe you cover (rarer ingredients weigh more, and tiny
     recipes are smoothed down) + 0.5 × how many of your ingredients it uses.
-  - **semantic** = similarity between "what you have + what you're craving" and the recipe's embedded
-    description (name, origin, course, cooking methods, ingredients).
-  - The two are blended 70/30, or 55/45 when you type a craving.
+  - **semantic** = similarity between your ingredient list and the recipe's embedded description
+    (name, origin, course, cooking methods, ingredients).
+  - **score** = 0.7 × lexical + 0.3 × semantic. Recipes that use none of your ingredients are dropped.
 - `app/llm.py` handles the AI tips. Answers are cached by a key-value cache (in memory, or Redis if
   `REDIS_URL` is set) keyed on model + ingredients + recipes, so repeat questions cost nothing. A daily
   budget caps total Gemini calls.
@@ -42,7 +47,7 @@ optional craving  ─▶ query embedding ─▶ semantic score (cosine)      ─
 |---|---|---|
 | [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:African_Cuisine) | CC BY-SA 4.0 | ingredients, cooking-method tags, link |
 | Food blogs: 9jafoodie, Afrolems, Low Carb Africa, My Active Kitchen, My Diaspora Kitchen, Taste of Maroc, Yummy Medley | public recipe pages, robots.txt respected | ingredients, facts (time, servings, cuisine), method tags, author, link |
-| Serious Eats (original 2025 scrape) | as above | as above |
+| Serious Eats (original 2025 scrape) | public recipe pages | as above |
 
 Full cooking instructions are **not** stored or shown. The app links to the author's page for the method.
 Each recipe in `data/recipes.json` carries a `source` block with site, URL, author, licence (if any)
@@ -53,14 +58,19 @@ Immaculate Bites and Serious Eats now serve bot challenges; Kaluhi's Kitchen has
 
 ## Run locally
 
-Needs Python 3.10+.
+Needs Python 3.12+. With [uv](https://docs.astral.sh/uv/):
 
 ```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements-dev.txt
+uv venv .venv --python 3.12 --python-preference only-managed
+source .venv/bin/activate
+uv pip install -r requirements-dev.txt
 cp .env.example .env          # optional: add GEMINI_API_KEY for AI tips
-python wsgi.py                # http://127.0.0.1:5000
+PORT=8000 python wsgi.py      # http://localhost:8000
 ```
+
+Notes for macOS:
+- `only-managed` makes uv use its own Python. Anaconda's Python on Intel Macs can't install `onnxruntime`.
+- The default port is 5000, which AirPlay Receiver often uses, hence `PORT=8000`.
 
 The first start downloads the embedding model (about 70 MB) into `.cache/`.
 
@@ -91,7 +101,7 @@ in `app/ingredients.py`.
 | GET | `/api/health` | – | – |
 | GET | `/api/meta` | – | 120/min |
 | POST | `/api/recommend` | `{"ingredients": ["rice","tomato"], "region": "West Africa", "course": "Main", "diet": "vegetarian", "max_missing": 3, "limit": 4}` | 30/min per IP |
-| POST | `/api/tips` | `{"ingredients": [...], "recipe_ids": ["id1","id2","id3"]}` | 4/min, 30/day per IP, plus `AI_DAILY_BUDGET` overall |
+| POST | `/api/tips` | `{"ingredients": [...], "recipe_ids": ["id1","id2"]}` (1 to 4 ids) | 4/min, 30/day per IP, plus `AI_DAILY_BUDGET` overall |
 
 ## Deploy for free
 
@@ -129,4 +139,14 @@ app/static/     the web UI (plain HTML/CSS/JS, no build step)
 pipeline/       scrape.py, wikibooks.py, clean.py, build_index.py
 data/           recipes.json (served), embeddings.*, raw/ (scraper output, kept for re-cleaning)
 tests/          pytest suite
+docs/           README images
 ```
+
+## Licence
+
+- **Recipe data from Wikibooks** is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+  If you share it or an adapted version, credit Wikibooks contributors, note your changes and keep the
+  same licence.
+- **Data from the food blogs and Serious Eats** belongs to its authors. No open licence is implied;
+  check with the source before reusing it.
+- **Code:** no licence has been chosen yet, so default copyright applies.
