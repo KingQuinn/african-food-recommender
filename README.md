@@ -3,6 +3,8 @@
 Find African dishes you can cook with what's in your kitchen. A hybrid search (ingredient matching +
 embeddings) runs over 960+ cited recipes from across Africa.
 
+**Live demo:** https://african-food-recommender.vercel.app
+
 **Built with:** Flask · fastembed · ONNX Runtime · Gemini API
 
 ![Searching with rice, tomato, chicken and onion shows the top 4 matching dishes](docs/screenshot.jpg)
