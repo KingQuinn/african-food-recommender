@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import logging
+import tempfile
 import threading
 from functools import lru_cache
 from pathlib import Path
@@ -14,6 +15,7 @@ import numpy as np
 log = logging.getLogger(__name__)
 
 MODEL_NAME = "BAAI/bge-small-en-v1.5"
+MODEL_DIR = Path(__file__).resolve().parent.parent / "model"  # bundled copy, see pipeline/fetch_model.py
 QUERY_PREFIX = "Represent this sentence for searching relevant passages: "
 
 
@@ -55,7 +57,11 @@ class Embedder:
                 from fastembed import TextEmbedding
 
                 log.info("loading embedding model %s", MODEL_NAME)
-                self._model = TextEmbedding(MODEL_NAME, cache_dir=self.cache_dir, threads=1)
+                options = {"cache_dir": self.cache_dir}
+                if (MODEL_DIR / "model_optimized.onnx").exists():
+                    # fastembed creates cache_dir even when unused, so give it a writable one
+                    options = {"cache_dir": tempfile.gettempdir(), "specific_model_path": str(MODEL_DIR)}
+                self._model = TextEmbedding(MODEL_NAME, threads=1, **options)
             return self._model
 
     def embed(self, texts: list[str]) -> np.ndarray:

@@ -21,3 +21,9 @@ faiss_index/
 
 # Local Claude Code preview config
 .claude/
+
+# Embedding model fetched at build time (pipeline/fetch_model.py)
+model/
+
+# Vercel CLI
+.vercel/

@@ -75,7 +75,7 @@ def create_app(config: dict | None = None) -> Flask:
     if config:
         app.config.update(config)
 
-    # Render, Fly, HF Spaces etc. sit behind one proxy; trust it for the client IP.
+    # Vercel, Render etc. sit behind one proxy; trust it for the client IP.
     app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1)
 
     limiter = Limiter(get_remote_address, app=app, default_limits=["120 per minute"],
