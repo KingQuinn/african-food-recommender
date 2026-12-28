@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-29",
  "count": 960,
  "notes": "Ingredient lists and facts are summarised from the cited pages; full methods stay with their authors. Wikibooks recipes are CC BY-SA 4.0 (Wikibooks contributors).",
  "sources": [
@@ -55,10 +55,8 @@
     "boiled"
    ],
    "keywords": [],
-   "diet": [
-    "vegan",
-    "vegetarian"
-   ],
+   "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -124,6 +122,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -194,6 +196,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -261,6 +264,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -320,6 +326,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -362,6 +372,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -421,6 +434,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -502,6 +518,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -550,6 +569,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -630,6 +652,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -671,6 +694,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -746,6 +773,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -837,6 +868,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -918,6 +953,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -979,6 +1018,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -1074,6 +1118,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -1126,6 +1173,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -1227,6 +1277,11 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -1301,6 +1356,11 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "peanut",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -1346,6 +1406,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -1426,6 +1490,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -1473,6 +1538,9 @@
     "Calabar vegetable soup"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -1547,6 +1615,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -1601,6 +1670,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -1691,6 +1761,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -1758,6 +1832,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -1841,6 +1919,11 @@
     "Cameroon fish roll"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -1919,6 +2002,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -1987,6 +2074,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -2063,6 +2153,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -2151,6 +2244,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -2226,6 +2324,10 @@
     "ndole"
    ],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -2302,6 +2404,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -2348,6 +2451,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -2417,6 +2523,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -2496,6 +2605,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -2566,6 +2678,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -2633,6 +2746,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -2717,6 +2831,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -2767,6 +2882,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -2848,6 +2967,10 @@
     "fumbwa recipe"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -2929,6 +3052,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -3002,6 +3129,9 @@
     "poulet moambe"
    ],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -3071,6 +3201,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -3151,6 +3285,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -3241,6 +3376,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -3329,6 +3465,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -3413,6 +3550,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -3498,6 +3636,9 @@
     "ethiopian beef tibs"
    ],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -3577,6 +3718,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -3657,6 +3802,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -3698,6 +3846,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -3769,6 +3918,7 @@
     "berbere chicken"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -3829,6 +3979,9 @@
    "diet": [
     "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -3908,6 +4061,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -3999,6 +4157,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -4074,6 +4235,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -4153,6 +4315,10 @@
     "spicy ethiopian chicken stew"
    ],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -4233,6 +4399,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -4308,6 +4477,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -4370,6 +4540,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -4450,6 +4621,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -4526,6 +4700,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -4585,6 +4763,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -4642,6 +4824,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -4712,6 +4895,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -4777,6 +4964,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -4852,6 +5040,10 @@
    "diet": [
     "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "soy",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -4938,6 +5130,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -4984,6 +5179,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -5072,6 +5270,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -5138,6 +5339,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -5204,6 +5408,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -5280,6 +5485,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -5359,6 +5565,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -5430,6 +5639,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -5486,6 +5698,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -5556,6 +5769,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -5633,6 +5849,7 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -5695,6 +5912,9 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "milk"
    ],
    "tags": [],
    "ingredients": [
@@ -5789,6 +6009,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -5866,6 +6087,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -5956,6 +6178,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -6059,6 +6282,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -6153,6 +6377,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -6228,6 +6453,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -6317,6 +6545,9 @@
     "Kenyan recipes"
    ],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -6408,6 +6639,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -6480,6 +6712,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -6534,6 +6767,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -6598,6 +6832,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -6653,6 +6888,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -6723,8 +6959,10 @@
    "servings": null,
    "methods": [],
    "keywords": [],
-   "diet": [
-    "vegetarian"
+   "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -6775,6 +7013,7 @@
     "Kenyan Pilau rice"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -6861,6 +7100,10 @@
     "Kenyan Keema chapati"
    ],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -6938,6 +7181,9 @@
     "Sambusas"
    ],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -7021,6 +7267,7 @@
     "Kenyan recipes"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -7119,6 +7366,9 @@
     "kuku paka"
    ],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -7206,6 +7456,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -7273,6 +7527,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -7372,6 +7629,9 @@
     "Kenyan recipes"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -7444,6 +7704,7 @@
     "Kenyan recipes"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -7514,6 +7775,7 @@
     "nyama choma"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -7583,6 +7845,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -7624,6 +7889,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -7698,6 +7964,7 @@
     "sukuma wiki"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -7762,6 +8029,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -7811,6 +8079,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -7852,6 +8123,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -7920,6 +8194,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -7991,6 +8266,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -8036,6 +8314,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -8109,6 +8388,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -8185,6 +8465,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -8255,6 +8536,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -8327,6 +8609,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -8420,6 +8705,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -8494,6 +8780,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -8542,6 +8829,9 @@
    "diet": [
     "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "peanut"
    ],
    "tags": [],
    "ingredients": [
@@ -8607,6 +8897,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg",
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -8669,6 +8963,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -8750,6 +9045,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -8811,6 +9107,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -8873,6 +9172,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -8945,6 +9245,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -9006,6 +9307,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -9064,6 +9366,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -9129,6 +9432,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -9175,6 +9481,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -9250,6 +9557,11 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -9304,6 +9616,9 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg"
    ],
    "tags": [],
    "ingredients": [
@@ -9367,6 +9682,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -9473,6 +9789,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -9556,6 +9875,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -9638,6 +9961,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -9722,6 +10048,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -9777,6 +10106,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -9840,6 +10170,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -9943,6 +10274,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -9982,6 +10316,10 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -10039,6 +10377,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -10111,6 +10450,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -10198,6 +10541,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -10274,6 +10618,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -10362,6 +10707,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -10402,6 +10750,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -10461,6 +10810,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -10525,6 +10878,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -10598,6 +10952,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -10656,6 +11014,10 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -10716,6 +11078,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -10796,6 +11161,9 @@
    "diet": [
     "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -10880,6 +11248,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -10989,6 +11360,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -11042,6 +11416,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -11084,6 +11459,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -11162,6 +11542,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -11203,6 +11584,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -11242,6 +11624,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -11313,6 +11698,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -11421,6 +11810,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -11466,6 +11858,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -11513,6 +11906,9 @@
    "diet": [
     "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -11565,6 +11961,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -11608,6 +12005,9 @@
    "diet": [
     "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -11672,6 +12072,11 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -11721,6 +12126,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -11764,6 +12170,11 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "tree nuts",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -11828,6 +12239,12 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -11939,6 +12356,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -12029,6 +12449,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -12108,6 +12529,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "sesame",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -12255,6 +12681,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -12388,6 +12819,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -12474,6 +12908,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -12542,6 +12977,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -12623,6 +13059,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -12680,6 +13117,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -12749,6 +13187,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -12805,6 +13247,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -12873,6 +13316,11 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "tree nuts",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -12957,6 +13405,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -13006,6 +13458,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -13071,6 +13524,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -13157,6 +13611,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -13230,6 +13685,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -13284,6 +13743,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -13345,6 +13805,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -13418,6 +13882,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -13482,6 +13949,11 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -13594,6 +14066,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -13665,6 +14140,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -13765,6 +14244,11 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -13820,6 +14304,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -13935,6 +14422,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -14019,6 +14509,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -14070,6 +14565,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -14182,6 +14681,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -14256,6 +14756,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -14326,6 +14829,7 @@
     "Molokhia"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -14390,6 +14894,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -14453,6 +14962,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -14511,6 +15024,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -14586,6 +15102,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -14705,6 +15226,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -14761,6 +15287,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -14856,6 +15383,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -14954,6 +15484,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -15027,6 +15558,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -15103,6 +15635,11 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -15149,6 +15686,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -15239,6 +15777,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -15315,6 +15854,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -15389,6 +15929,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -15467,6 +16010,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -15585,6 +16131,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -15655,6 +16202,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -15740,6 +16288,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -15829,6 +16380,9 @@
     "sweet Moroccan m'qualli recipe"
    ],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -15908,6 +16462,12 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -16007,6 +16567,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -16090,6 +16651,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -16177,6 +16743,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -16263,6 +16832,7 @@
     "Mqila Slaouia"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -16323,6 +16893,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -16371,6 +16944,10 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -16428,6 +17005,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -16486,6 +17064,10 @@
    ],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -16548,6 +17130,10 @@
     "Kebab Maghdour"
    ],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -16629,6 +17215,10 @@
     "l'ham m'hammar"
    ],
    "diet": [],
+   "allergens": [
+    "milk",
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -16700,6 +17290,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "sesame",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -16790,6 +17384,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -16841,6 +17436,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -16937,6 +17533,10 @@
     "mrouzia"
    ],
    "diet": [],
+   "allergens": [
+    "milk",
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -17024,6 +17624,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -17083,6 +17686,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -17151,6 +17755,7 @@
     "gourd recipes"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -17231,6 +17836,7 @@
     "Moroccan liver with caul fat"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -17287,6 +17893,7 @@
     "Moroccan heart and kidney kebabs"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -17338,6 +17945,10 @@
     "rfissa"
    ],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -17432,6 +18043,11 @@
     "Moroccan chicken with pears"
    ],
    "diet": [],
+   "allergens": [
+    "milk",
+    "sesame",
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -17528,6 +18144,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -17606,6 +18225,10 @@
     "tagine with pumpkin paste"
    ],
    "diet": [],
+   "allergens": [
+    "milk",
+    "sesame"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -17691,6 +18314,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -17762,6 +18388,10 @@
     "Moroccan couscous"
    ],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -17895,6 +18525,9 @@
     "Moroccan barley soup with tomatoes"
    ],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -17972,6 +18605,10 @@
     "moroccan diced vegetable soup"
    ],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -18063,6 +18700,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -18172,6 +18813,9 @@
     "one-dish"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -18289,6 +18933,10 @@
     "Moroccan stuffed sardines"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -18340,6 +18988,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -18410,6 +19061,10 @@
     "Morocca harira"
    ],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -18523,6 +19178,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -18581,6 +19237,7 @@
     "Moroccan kefta"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -18670,6 +19327,9 @@
     "moroccan meatballs"
    ],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -18757,6 +19417,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -18844,6 +19508,7 @@
     "Moroccan Kefta dyal Gharb Recipe"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -18924,6 +19589,12 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg",
+    "milk",
+    "sesame",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -18993,6 +19664,7 @@
     "qotban"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -19059,6 +19731,7 @@
     "traditional"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -19164,6 +19837,7 @@
     "tagine with cauliflower"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -19266,6 +19940,7 @@
     "mokh"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -19343,6 +20018,7 @@
     "Moroccan liver kebabs"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -19397,6 +20073,7 @@
     "stewed white beans"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -19483,6 +20160,9 @@
     "Moroccan meatball tagine"
    ],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -19592,6 +20272,12 @@
     "rfissa"
    ],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -19721,6 +20407,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -19784,6 +20474,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -19846,6 +20540,9 @@
     "pureed vegetable soup"
    ],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -19944,6 +20641,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -20023,6 +20721,9 @@
     "Moroccan roasted chicken"
    ],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -20121,6 +20822,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -20184,6 +20886,9 @@
     "sardine balls"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -20283,6 +20988,14 @@
     "special occasion"
    ],
    "diet": [],
+   "allergens": [
+    "egg",
+    "fish",
+    "milk",
+    "shellfish",
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -20390,6 +21103,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -20449,6 +21165,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -20495,6 +21215,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -20582,6 +21303,7 @@
     "split pea bessara"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -20659,6 +21381,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -20755,6 +21480,9 @@
     "Moroccan steamed lamb"
    ],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -20833,6 +21561,9 @@
     "spleen"
    ],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -20937,6 +21668,10 @@
     "hergma"
    ],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -21029,6 +21764,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -21081,6 +21819,7 @@
     "ras el hanout recipe"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -21181,6 +21920,11 @@
     "seffa medfouna"
    ],
    "diet": [],
+   "allergens": [
+    "milk",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -21264,6 +22008,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -21328,8 +22075,10 @@
     "Moroccan pumpkin paste"
    ],
    "diet": [
-    "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "sesame"
    ],
    "tags": [],
    "ingredients": [
@@ -21387,6 +22136,7 @@
     "African recipes  Easy recipes recipes"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -21470,6 +22220,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -21522,6 +22276,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -21568,8 +22325,11 @@
    ],
    "keywords": [],
    "diet": [
-    "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "egg",
+    "milk"
    ],
    "tags": [],
    "ingredients": [
@@ -21634,6 +22394,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -21689,6 +22452,10 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -21750,6 +22517,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "peanut",
+    "sesame"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -21793,6 +22564,11 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -21858,6 +22634,7 @@
     "peri peri chicken wings"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -21924,6 +22701,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -22004,6 +22782,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -22062,6 +22843,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -22141,6 +22927,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -22218,6 +23005,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -22307,6 +23097,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -22378,6 +23169,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -22445,6 +23240,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -22536,6 +23336,7 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -22608,6 +23409,11 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -22665,6 +23471,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -22772,6 +23581,10 @@
     "South African recipes"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -22849,6 +23662,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -22923,6 +23739,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -22981,6 +23798,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -23051,6 +23869,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -23114,6 +23935,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -23179,6 +24003,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -23252,6 +24077,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -23317,6 +24145,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -23361,6 +24190,9 @@
    "diet": [
     "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "peanut"
    ],
    "tags": [],
    "ingredients": [
@@ -23431,6 +24263,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -23475,6 +24308,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -23548,6 +24382,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -23609,6 +24444,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -23690,6 +24526,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -23768,6 +24607,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -23821,6 +24661,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "sesame",
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -23898,6 +24743,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -23964,6 +24812,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -24045,6 +24894,10 @@
     "spicy cabbage rice"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -24133,6 +24986,7 @@
     "goat stew"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -24211,6 +25065,9 @@
     "fried catfish steaks"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -24275,6 +25132,7 @@
     "peppered goat meat"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -24350,6 +25208,9 @@
     "oven baked catfish"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -24425,6 +25286,10 @@
     "bitter leaf soup"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -24511,6 +25376,7 @@
     "chermoula chicken"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -24564,6 +25430,7 @@
     "chicken brochettes"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -24642,6 +25509,7 @@
     "chicken pepper soup"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -24702,6 +25570,9 @@
     "cow heel soup"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -24786,6 +25657,7 @@
     "eggplant chicken stew"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -24859,6 +25731,7 @@
     "fried chicken drumsticks"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -24917,6 +25790,7 @@
     "harissa chicken"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -24978,6 +25852,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -25026,6 +25903,7 @@
     "how to boil chicken breasts"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -25077,6 +25955,7 @@
     "Jamaican curry goat"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -25145,6 +26024,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -25231,6 +26114,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -25324,6 +26210,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -25415,6 +26304,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -25476,6 +26368,7 @@
     "mixed berry popsicle"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -25525,6 +26418,9 @@
     "ofada stew"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -25592,6 +26488,9 @@
     "pan seared tilapia"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -25652,6 +26551,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -25727,6 +26630,13 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "sesame",
+    "shellfish",
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -25800,6 +26710,9 @@
     "salmon stew"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -25880,6 +26793,7 @@
     "sausage rougaille"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -25968,6 +26882,10 @@
     "seafood okro"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -26049,6 +26967,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -26127,6 +27048,9 @@
     "shirataki noodle stir fry"
    ],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -26200,6 +27124,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -26273,6 +27201,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -26342,6 +27274,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -26412,6 +27348,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -26497,6 +27437,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -26547,6 +27488,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -26616,6 +27560,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -26703,6 +27648,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -26781,6 +27729,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -26863,6 +27814,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -26952,6 +27904,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -27033,6 +27989,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -27115,6 +28074,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -27196,6 +28158,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -27250,6 +28215,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -27328,6 +28296,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -27394,6 +28365,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -27481,6 +28455,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -27573,6 +28550,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -27643,6 +28621,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -27725,6 +28706,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -27795,6 +28779,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -27852,6 +28839,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -27901,6 +28891,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -27950,6 +28941,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -27999,6 +28991,9 @@
     "Ghana sweet bread"
    ],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -28046,6 +29041,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -28119,6 +29117,11 @@
     "homemade fried pies"
    ],
    "diet": [],
+   "allergens": [
+    "milk",
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -28195,6 +29198,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -28241,6 +29247,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -28291,6 +29298,9 @@
    "diet": [
     "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -28351,6 +29361,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -28400,6 +29413,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -28444,6 +29460,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -28492,6 +29509,7 @@
     "zobo drink"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -28545,6 +29563,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -28609,6 +29630,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -28661,6 +29685,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -28703,6 +29730,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -28764,6 +29794,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -28839,6 +29872,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -28932,6 +29969,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -28998,6 +30036,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -29059,6 +30100,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -29128,6 +30172,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -29196,6 +30245,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -29255,6 +30305,10 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -29322,6 +30376,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -29395,6 +30452,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -29468,6 +30528,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -29545,6 +30608,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -29602,6 +30666,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -29684,6 +30752,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -29749,6 +30821,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -29792,6 +30867,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -29823,6 +30899,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -29882,6 +30962,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -29948,6 +31032,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -30024,6 +31112,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -30091,6 +31183,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -30152,6 +31248,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -30200,6 +31297,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -30247,6 +31345,10 @@
     "how to make afang soup"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -30312,6 +31414,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -30387,6 +31493,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -30445,6 +31555,10 @@
     "Efik soup"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -30514,6 +31628,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -30581,6 +31699,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -30672,6 +31793,9 @@
     "nigerian fish stew"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -30748,6 +31872,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -30795,6 +31920,7 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -30846,6 +31972,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -30890,6 +32019,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -30936,6 +32066,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -30997,6 +32130,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -31049,6 +32183,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -31128,6 +32266,9 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg"
    ],
    "tags": [],
    "ingredients": [
@@ -31211,6 +32352,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -31281,6 +32425,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -31342,6 +32489,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish",
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -31411,6 +32563,12 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -31488,6 +32646,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -31543,6 +32704,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -31587,6 +32749,7 @@
     "Nigerian pepper soup"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -31656,6 +32819,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -31705,6 +32869,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -31750,6 +32917,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -31806,6 +32977,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -31879,6 +33054,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -31951,6 +33130,10 @@
     "How to make ayamase"
    ],
    "diet": [],
+   "allergens": [
+    "egg",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -32014,6 +33197,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -32077,6 +33263,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -32141,6 +33330,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -32218,6 +33411,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -32262,6 +33458,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -32337,6 +33536,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -32407,6 +33610,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -32473,6 +33680,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -32546,6 +33757,10 @@
     "palm nut soup"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -32622,9 +33837,10 @@
     "pounded"
    ],
    "keywords": [],
-   "diet": [
-    "vegan",
-    "vegetarian"
+   "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
    ],
    "tags": [],
    "ingredients": [
@@ -32662,6 +33878,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -32712,6 +33929,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -32783,6 +34003,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -32827,9 +34050,9 @@
     "boiled"
    ],
    "keywords": [],
-   "diet": [
-    "vegan",
-    "vegetarian"
+   "diet": [],
+   "allergens": [
+    "shellfish"
    ],
    "tags": [],
    "ingredients": [
@@ -32871,6 +34094,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -32925,6 +34151,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -32993,6 +34222,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -33059,6 +34289,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish",
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -33131,6 +34366,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "sesame",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -33199,6 +34438,10 @@
     "beniseed soup"
    ],
    "diet": [],
+   "allergens": [
+    "sesame",
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -33282,6 +34525,10 @@
     "ofe onugbu"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -33351,6 +34598,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -33426,6 +34676,9 @@
     "nigerian scent leaf soup"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -33487,6 +34740,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -33534,6 +34791,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -33573,6 +34833,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -33632,6 +34896,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -33690,6 +34958,10 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "peanut",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -33737,6 +35009,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -33814,6 +35090,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -33851,6 +35130,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -33911,6 +35194,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -33972,6 +35258,9 @@
     "Nigerian pepper soup"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -34061,6 +35350,9 @@
     "nigerian jollof rice keto version"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -34130,6 +35422,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -34177,6 +35470,12 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg",
+    "milk",
+    "peanut",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -34241,6 +35540,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -34306,6 +35610,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -34369,6 +35676,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -34467,6 +35779,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -34538,6 +35854,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -34605,6 +35924,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -34660,6 +35980,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -34693,6 +36017,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -34732,6 +36060,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -34793,6 +36122,9 @@
     "nigerian suya"
    ],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -34839,6 +36171,9 @@
     "suya chicken wings"
    ],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -34898,6 +36233,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -34965,6 +36303,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -35016,6 +36357,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -35072,6 +36416,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -35137,6 +36484,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -35208,6 +36556,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -35291,6 +36642,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -35350,6 +36704,12 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg",
+    "sesame",
+    "soy",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -35424,6 +36784,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -35477,6 +36841,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -35547,6 +36914,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -35618,6 +36989,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -35701,6 +37075,7 @@
     "nigerian coconut fried rice"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -35784,6 +37159,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -35837,6 +37216,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -35878,10 +37258,8 @@
     "Coconut Jollof rice",
     "coconut rice"
    ],
-   "diet": [
-    "vegan",
-    "vegetarian"
-   ],
+   "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -35952,6 +37330,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -35996,6 +37377,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -36046,6 +37428,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -36097,6 +37480,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -36151,6 +37535,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -36215,6 +37602,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -36277,6 +37667,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -36346,6 +37741,10 @@
     "firecracker shrimp"
    ],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -36393,6 +37792,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -36442,6 +37842,9 @@
     "nigerian peppered fish"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -36511,6 +37914,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -36577,6 +37983,9 @@
     "curry rice"
    ],
    "diet": [],
+   "allergens": [
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -36644,6 +38053,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -36715,6 +38125,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -36789,6 +38203,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -36852,6 +38270,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -36923,6 +38345,11 @@
     "Meat Pie"
    ],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -37023,6 +38450,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -37101,6 +38529,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -37186,6 +38619,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -37236,6 +38673,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -37289,6 +38730,9 @@
     "edikang ikong soup"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -37352,6 +38796,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -37423,6 +38871,10 @@
     "nigerian vegetable soup"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -37496,6 +38948,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -37557,6 +39010,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -37599,6 +39053,10 @@
     "How to make efo riro"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -37672,6 +39130,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -37707,6 +39166,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -37780,6 +39242,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -37868,6 +39333,10 @@
     "Nigerian vegetable stew"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -37938,6 +39407,10 @@
     "Nigerian spinach stew"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -38027,6 +39500,9 @@
     "nigerian spinach stew"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -38112,6 +39588,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -38174,6 +39653,9 @@
    ],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg"
    ],
    "tags": [
     "low-carb"
@@ -38251,6 +39733,10 @@
     "Nigerian egusi soup"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -38324,6 +39810,10 @@
     "egusi stew"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -38409,6 +39899,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -38476,6 +39971,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -38567,6 +40067,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -38634,6 +40138,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -38699,6 +40207,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -38775,6 +40287,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -38821,6 +40334,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -38868,6 +40382,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -38935,6 +40452,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -38986,6 +40504,9 @@
     "jute leaves soup"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -39042,6 +40563,9 @@
     "molokhia"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -39095,6 +40619,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -39153,6 +40680,10 @@
     "nigerian pepper soup"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -39224,6 +40755,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -39295,6 +40829,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -39367,6 +40904,10 @@
     "fisherman soup"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -39457,6 +40998,11 @@
     "fonio grits and shrimp"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "milk",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -39509,6 +41055,10 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -39577,6 +41127,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -39633,6 +41184,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -39679,6 +41231,9 @@
     "how to fry yam"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -39750,6 +41305,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -39789,6 +41347,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -39824,6 +41383,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -39871,6 +41431,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -39917,6 +41480,9 @@
     "garden egg stew"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -39993,6 +41559,11 @@
     "Nigerian eggplant sauce"
    ],
    "diet": [],
+   "allergens": [
+    "egg",
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -40062,6 +41633,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -40114,6 +41690,10 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "tree nuts"
    ],
    "tags": [],
    "ingredients": [
@@ -40173,6 +41753,10 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg",
+    "peanut"
    ],
    "tags": [],
    "ingredients": [
@@ -40237,6 +41821,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -40312,6 +41900,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -40366,6 +41957,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -40412,6 +42006,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -40457,6 +42052,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -40504,6 +42100,12 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "fish",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -40562,6 +42164,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -40629,6 +42232,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "peanut",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -40680,6 +42288,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -40738,6 +42349,12 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -40815,6 +42432,9 @@
     "nigerian pepper soup"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -40874,6 +42494,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -40924,6 +42545,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -40975,6 +42597,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -41024,6 +42649,10 @@
     "groundnut soup"
    ],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -41105,6 +42734,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -41190,6 +42824,11 @@
     "Peanut Soup"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -41271,6 +42910,10 @@
     "Nigerian peanut stew"
    ],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -41338,6 +42981,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -41393,6 +43039,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -41435,6 +43082,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -41485,6 +43133,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -41531,8 +43180,10 @@
    ],
    "keywords": [],
    "diet": [
-    "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "milk"
    ],
    "tags": [],
    "ingredients": [
@@ -41570,6 +43221,11 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -41622,6 +43278,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -41717,6 +43374,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -41771,6 +43431,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -41815,6 +43479,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -41906,6 +43573,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -41953,6 +43623,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -42077,6 +43751,7 @@
     "Nigerian boiled meat"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -42135,6 +43810,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -42182,6 +43858,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -42243,6 +43920,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -42306,6 +43987,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -42389,6 +44074,10 @@
     "stewed okra"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -42464,6 +44153,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -42540,6 +44233,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -42595,6 +44291,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -42640,6 +44340,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -42691,6 +44392,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -42758,6 +44463,9 @@
     "spicy goat head"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -42837,6 +44545,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -42928,6 +44641,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -42983,8 +44699,10 @@
    ],
    "keywords": [],
    "diet": [
-    "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "milk"
    ],
    "tags": [],
    "ingredients": [
@@ -43056,6 +44774,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -43124,10 +44845,8 @@
     "fried"
    ],
    "keywords": [],
-   "diet": [
-    "vegan",
-    "vegetarian"
-   ],
+   "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -43201,6 +44920,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -43260,6 +44982,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -43303,6 +45026,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -43419,6 +45147,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -43481,6 +45212,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -43548,6 +45282,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -43611,6 +45349,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -43675,6 +45414,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "sesame"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -43717,6 +45459,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -43808,6 +45553,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -43865,6 +45613,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -43910,6 +45659,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -43951,6 +45703,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -43999,6 +45754,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -44042,6 +45800,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -44094,6 +45855,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -44168,6 +45930,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -44231,6 +45996,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -44274,6 +46042,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -44317,6 +46086,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -44398,6 +46171,10 @@
     "cauliflower jollof rice"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -44455,6 +46232,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -44515,6 +46295,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -44592,6 +46376,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -44641,6 +46426,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -44704,6 +46492,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -44775,6 +46567,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -44853,6 +46646,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -44920,6 +46714,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -44994,6 +46791,9 @@
     "seafood medley fried rice"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -45067,6 +46867,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -45144,6 +46949,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -45217,6 +47026,9 @@
     "steamed bean pudding"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -45284,6 +47096,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -45344,6 +47160,10 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg",
+    "milk"
    ],
    "tags": [],
    "ingredients": [
@@ -45408,6 +47228,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -45475,6 +47299,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -45543,6 +47368,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -45614,6 +47443,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -45680,6 +47512,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -45747,6 +47583,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -45815,6 +47655,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -45869,6 +47710,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -45916,6 +47758,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -45953,6 +47796,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -46007,6 +47854,10 @@
     "honey beans"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -46062,6 +47913,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -46155,6 +48007,7 @@
     "Tomato stew"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -46229,6 +48082,7 @@
     "nigerian beef stew"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -46310,6 +48164,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -46389,6 +48247,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -46459,6 +48321,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -46503,6 +48366,9 @@
    "diet": [
     "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -46558,6 +48424,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -46599,6 +48468,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -46653,6 +48525,7 @@
     "Chapman drink"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -46708,6 +48581,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -46765,6 +48639,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -46845,6 +48724,7 @@
     "Nigerian stew recipe"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -46910,6 +48790,11 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -46966,6 +48851,10 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -47032,6 +48921,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -47097,6 +48989,12 @@
     "Vegan jam filled donuts"
    ],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -47162,6 +49060,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -47241,6 +49142,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -47301,6 +49206,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -47350,6 +49258,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -47421,6 +49332,9 @@
     "nigerian fish stew"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -47507,6 +49421,10 @@
     "nigerian fish stew"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -47574,6 +49492,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -47650,6 +49571,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -47690,6 +49614,9 @@
     "Spicy fried fish and chips"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -47764,6 +49691,10 @@
     "Nigerian fried rice"
    ],
    "diet": [],
+   "allergens": [
+    "milk",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -47863,6 +49794,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -47950,6 +49884,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -48035,6 +49970,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -48102,6 +50038,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -48169,6 +50110,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -48251,6 +50195,9 @@
     "Party jollof rice"
    ],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -48330,6 +50277,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -48408,6 +50359,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -48448,6 +50400,10 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "peanut"
    ],
    "tags": [],
    "ingredients": [
@@ -48511,6 +50467,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -48550,6 +50507,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -48605,6 +50565,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -48699,6 +50664,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -48764,6 +50733,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -48831,6 +50805,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -48912,6 +50890,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -48980,6 +50962,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -49042,6 +51028,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -49113,6 +51103,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -49176,6 +51170,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -49243,6 +51241,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -49322,6 +51324,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -49404,6 +51407,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -49478,6 +51482,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -49525,6 +51533,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -49630,6 +51642,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -49682,6 +51695,7 @@
     "nigerian pepper soup with offal meat"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -49748,6 +51762,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -49823,6 +51838,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -49884,6 +51900,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -49927,6 +51947,9 @@
    "diet": [
     "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -49983,6 +52006,9 @@
    "diet": [
     "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -50046,6 +52072,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -50101,6 +52128,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -50183,6 +52211,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -50249,6 +52278,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -50285,6 +52315,10 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg",
+    "milk"
    ],
    "tags": [],
    "ingredients": [
@@ -50384,6 +52418,10 @@
     "Small chops"
    ],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -50474,9 +52512,9 @@
     "boiled"
    ],
    "keywords": [],
-   "diet": [
-    "vegan",
-    "vegetarian"
+   "diet": [],
+   "allergens": [
+    "shellfish"
    ],
    "tags": [],
    "ingredients": [
@@ -50552,6 +52590,10 @@
     "spinach vegetable soup"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -50636,6 +52678,10 @@
     "Small chops"
    ],
    "diet": [],
+   "allergens": [
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -50714,6 +52760,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -50753,6 +52800,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -50816,6 +52866,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -50882,6 +52935,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -50947,6 +53001,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -51004,6 +53061,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -51047,6 +53108,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -51106,6 +53170,7 @@
     "Nigerian tomato stew"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -51185,6 +53250,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -51261,6 +53330,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -51324,6 +53397,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -51379,6 +53456,9 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg"
    ],
    "tags": [],
    "ingredients": [
@@ -51452,6 +53532,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -51501,6 +53582,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -51588,6 +53672,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -51664,6 +53751,7 @@
     "Nigerian Tomato sauce"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -51738,6 +53826,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -51795,6 +53887,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -51872,6 +53967,9 @@
     "Nigerian spicy popcorn and peanuts"
    ],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -51923,6 +54021,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -51993,6 +54094,9 @@
     "spicy cow feet"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -52069,6 +54173,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -52109,6 +54214,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -52191,6 +54301,9 @@
     "ofada stew recipe"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -52256,6 +54369,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -52324,6 +54441,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -52391,6 +54512,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -52461,6 +54586,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -52526,6 +54655,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -52602,6 +54735,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -52665,6 +54802,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -52728,6 +54869,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -52795,6 +54940,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -52853,6 +55002,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -52916,6 +55069,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -52971,6 +55128,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -53052,6 +55213,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -53122,6 +55287,10 @@
     "Ogbono soup"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -53184,6 +55353,9 @@
     "ogbono soup"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -53249,6 +55421,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -53284,6 +55457,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -53390,6 +55564,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -53435,6 +55610,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -53498,6 +55677,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -53569,6 +55751,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -53608,6 +55793,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -53663,6 +55852,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -53716,6 +55909,10 @@
     "Okra dish"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -53794,6 +55991,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -53860,6 +56060,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -53917,6 +56122,10 @@
     "okro soup"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -54002,6 +56211,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -54077,6 +56290,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -54144,6 +56361,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -54210,6 +56430,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -54261,6 +56482,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -54316,6 +56538,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -54410,6 +56635,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -54485,6 +56714,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -54533,6 +56766,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -54600,6 +56837,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -54658,6 +56898,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -54731,6 +56975,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -54782,6 +57030,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -54847,6 +57099,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -54910,6 +57167,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -54993,6 +57251,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -55076,6 +57335,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -55118,6 +57378,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -55169,6 +57430,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -55220,6 +57485,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -55268,6 +57536,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -55326,6 +57598,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -55376,6 +57649,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -55423,6 +57699,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -55463,6 +57740,10 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -55505,6 +57786,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -55591,6 +57876,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -55662,6 +57951,11 @@
     "palm nut soup"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish",
+    "tree nuts"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -55721,6 +58015,9 @@
     "palm oil rice"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -55789,6 +58086,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -55854,6 +58152,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -55897,6 +58198,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -55963,6 +58268,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -56005,6 +58311,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -56060,6 +58370,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -56125,6 +58438,9 @@
     "spicy snail"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -56188,6 +58504,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -56259,6 +58579,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -56336,6 +58659,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -56424,8 +58748,10 @@
     "fried"
    ],
    "keywords": [],
-   "diet": [
-    "vegetarian"
+   "diet": [],
+   "allergens": [
+    "egg",
+    "shellfish"
    ],
    "tags": [],
    "ingredients": [
@@ -56501,6 +58827,12 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "fish",
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -56588,6 +58920,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -56666,6 +58999,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -56768,6 +59106,9 @@
     "okra soup"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -56824,6 +59165,11 @@
    ],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "egg",
+    "tree nuts",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -56890,6 +59236,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -56976,6 +59326,9 @@
     "Plantain"
    ],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -57050,6 +59403,11 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk",
+    "peanut",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -57114,6 +59472,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -57151,6 +59510,10 @@
    "diet": [
     "vegan",
     "vegetarian"
+   ],
+   "allergens": [
+    "peanut",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -57217,6 +59580,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -57263,6 +59629,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -57335,6 +59705,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -57430,6 +59804,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -57500,6 +59877,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -57552,8 +59930,9 @@
     "blended"
    ],
    "keywords": [],
-   "diet": [
-    "vegetarian"
+   "diet": [],
+   "allergens": [
+    "egg"
    ],
    "tags": [],
    "ingredients": [
@@ -57617,6 +59996,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -57692,6 +60072,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -57765,6 +60148,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -57823,6 +60209,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -57877,6 +60266,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "tree nuts",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -57947,6 +60341,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -58014,6 +60409,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -58066,6 +60464,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -58180,8 +60581,10 @@
     "kneaded"
    ],
    "keywords": [],
-   "diet": [
-    "vegetarian"
+   "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -58230,6 +60633,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -58313,6 +60720,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -58371,6 +60782,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -58437,6 +60851,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -58506,6 +60923,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -58561,6 +60981,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -58618,6 +61039,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -58667,6 +61089,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -58718,6 +61141,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -58760,6 +61186,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -58851,6 +61281,10 @@
     "sesame seed stew"
    ],
    "diet": [],
+   "allergens": [
+    "sesame",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -58917,6 +61351,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "peanut",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -58988,6 +61427,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -59071,6 +61515,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -59132,6 +61579,13 @@
     "Shrimp fried rice"
    ],
    "diet": [],
+   "allergens": [
+    "egg",
+    "sesame",
+    "shellfish",
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -59202,6 +61656,13 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "shellfish",
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -59289,6 +61750,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -59362,6 +61826,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -59401,6 +61866,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -59446,6 +61912,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -59509,6 +61978,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -59600,6 +62073,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -59684,6 +62162,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -59746,6 +62227,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -59820,6 +62304,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -59887,6 +62375,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -59938,6 +62430,11 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "milk",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -60020,6 +62517,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -60091,6 +62592,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -60166,6 +62671,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -60220,6 +62729,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -60292,6 +62805,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -60380,6 +62897,9 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -60448,6 +62968,9 @@
     "Spinach rice"
    ],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -60507,6 +63030,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -60566,6 +63093,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -60643,6 +63174,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -60697,6 +63229,10 @@
     "Stewed beans"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -60756,6 +63292,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -60811,6 +63350,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -60860,6 +63400,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -60931,6 +63472,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -61006,6 +63551,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -61072,6 +63621,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -61119,6 +63671,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -61194,6 +63750,7 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -61243,9 +63800,9 @@
     "blended"
    ],
    "keywords": [],
-   "diet": [
-    "vegan",
-    "vegetarian"
+   "diet": [],
+   "allergens": [
+    "peanut"
    ],
    "tags": [],
    "ingredients": [
@@ -61301,6 +63858,12 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "peanut",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -61380,6 +63943,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -61433,6 +64001,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -61479,9 +64051,9 @@
    "servings": null,
    "methods": [],
    "keywords": [],
-   "diet": [
-    "vegan",
-    "vegetarian"
+   "diet": [],
+   "allergens": [
+    "peanut"
    ],
    "tags": [],
    "ingredients": [
@@ -61546,6 +64118,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "soy",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -61597,6 +64174,11 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg",
+    "shellfish",
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -61648,6 +64230,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -61687,6 +64272,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -61754,6 +64342,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -61824,6 +64413,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -61875,6 +64465,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -62042,6 +64636,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -62101,6 +64698,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -62168,6 +64768,10 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk",
+    "soy"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -62232,6 +64836,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -62299,6 +64904,9 @@
    "methods": [],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -62355,6 +64963,7 @@
     "Tuwo shinkafa"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -62395,6 +65004,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -62464,6 +65074,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -62534,6 +65148,10 @@
     "Ukpaka"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -62616,6 +65234,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -62686,6 +65307,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -62756,6 +65381,9 @@
     "unripe plantain porridge"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -62820,6 +65448,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -62874,6 +65505,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -62912,6 +65544,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -62962,6 +65595,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -63013,6 +65647,9 @@
     "Nigerian shrimp stew"
    ],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -63076,6 +65713,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -63149,8 +65789,11 @@
     "kneaded"
    ],
    "keywords": [],
-   "diet": [
-    "vegetarian"
+   "diet": [],
+   "allergens": [
+    "egg",
+    "milk",
+    "wheat"
    ],
    "tags": [],
    "ingredients": [
@@ -63205,6 +65848,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -63252,6 +65896,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -63331,6 +65978,9 @@
     "yam porridge"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -63397,6 +66047,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -63453,6 +66106,10 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -63502,6 +66159,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -63566,6 +66227,9 @@
    "diet": [
     "vegetarian"
    ],
+   "allergens": [
+    "egg"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -63626,6 +66290,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "milk"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -63702,6 +66369,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -63757,6 +66427,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -63809,6 +66483,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -63851,6 +66526,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -63938,6 +66616,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -64028,6 +66709,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -64118,6 +66802,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -64199,6 +66886,9 @@
     "fonio porridge recipe"
    ],
    "diet": [],
+   "allergens": [
+    "tree nuts"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -64246,6 +66936,10 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "fish",
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -64315,6 +67009,9 @@
     "mafe"
    ],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -64390,6 +67087,7 @@
     "senegalese chicken yassa"
    ],
    "diet": [],
+   "allergens": [],
    "tags": [
     "low-carb"
    ],
@@ -64464,6 +67162,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -64514,6 +67213,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -64564,6 +67264,10 @@
    "keywords": [],
    "diet": [
     "vegetarian"
+   ],
+   "allergens": [
+    "milk",
+    "tree nuts"
    ],
    "tags": [],
    "ingredients": [
@@ -64622,6 +67326,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -64733,6 +67440,10 @@
     "tíe biou dienne"
    ],
    "diet": [],
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -64829,6 +67540,7 @@
     "vegan",
     "vegetarian"
    ],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -64881,6 +67593,9 @@
     "yassa fish"
    ],
    "diet": [],
+   "allergens": [
+    "fish"
+   ],
    "tags": [
     "low-carb"
    ],
@@ -64950,6 +67665,7 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -65020,10 +67736,8 @@
     "blended"
    ],
    "keywords": [],
-   "diet": [
-    "vegan",
-    "vegetarian"
-   ],
+   "diet": [],
+   "allergens": [],
    "tags": [],
    "ingredients": [
     {
@@ -65076,6 +67790,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "wheat"
+   ],
    "tags": [],
    "ingredients": [
     {
@@ -65164,6 +67881,9 @@
    ],
    "keywords": [],
    "diet": [],
+   "allergens": [
+    "peanut"
+   ],
    "tags": [],
    "ingredients": [
     {

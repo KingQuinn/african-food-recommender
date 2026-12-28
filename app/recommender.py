@@ -20,6 +20,7 @@ import numpy as np
 
 from app.embeddings import Embedder
 from app.ingredients import canonical, is_staple, known, match
+from app.safety import Restrictions, recipe_allergens, recipe_text
 
 SEMANTIC_WEIGHT = 0.3  # share of the final score from embedding similarity
 
@@ -33,7 +34,7 @@ class Query:
     diet: str | None = None
     max_missing: int | None = None
     limit: int = 4
-    unknown: list[str] = field(default_factory=list)
+    avoid: Restrictions = field(default_factory=Restrictions)
 
 
 class Recommender:
@@ -42,10 +43,14 @@ class Recommender:
         self.vectors = vectors
         self.embedder = embedder
         self.by_id = {r["id"]: r for r in recipes}
+        self.allergens = {r["id"]: recipe_allergens(r) for r in recipes}
         self.core = [[i["name"] for i in r["ingredients"] if not is_staple(i["name"])] for r in recipes]
         df = Counter(name for names in self.core for name in set(names))
         n = len(recipes)
         self.idf = {name: math.log(1 + n / count) for name, count in df.items()}
+
+    def is_food(self, name: str) -> bool:
+        return name in self.idf or known(name) or is_staple(name)
 
     def normalise(self, raw: list[str]) -> tuple[list[str], list[str]]:
         """User text -> canonical names (deduped), plus the ones we only kept as typed."""
@@ -54,7 +59,7 @@ class Recommender:
             c = canonical(text)
             if c and c not in names:
                 names.append(c)
-                if c not in self.idf and not known(c) and not is_staple(c):
+                if not self.is_food(c):
                     unknown.append(text)
         return names, unknown
 
@@ -68,7 +73,13 @@ class Recommender:
         return ((not q.region or r["region"] == q.region)
                 and (not q.country or r["country"] == q.country)
                 and (not q.course or r["course"] == q.course)
-                and (not q.diet or q.diet in r["diet"]))
+                and (not q.diet or q.diet in r["diet"])
+                and not self._must_avoid(r, q.avoid))
+
+    def _must_avoid(self, r: dict, avoid: Restrictions) -> bool:
+        if avoid.allergens & self.allergens[r["id"]]:
+            return True
+        return bool(avoid.foods) and Restrictions(foods=avoid.foods).broken_by(recipe_text(r))
 
     def recommend(self, q: Query) -> dict:
         names, unknown = self.normalise(q.ingredients)

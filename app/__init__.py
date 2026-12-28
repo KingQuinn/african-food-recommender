@@ -18,6 +18,7 @@ from app.cache import make_cache
 from app.embeddings import Embedder, load_or_build
 from app.llm import AIUnavailable, BudgetExceeded, CookingAssistant
 from app.recommender import Query, Recommender
+from app.safety import make_safe, read_restrictions
 
 ROOT = Path(__file__).resolve().parent.parent
 log = logging.getLogger("app")
@@ -30,7 +31,7 @@ class BadInput(ValueError):
     pass
 
 
-def _str_list(value, field: str, max_items: int) -> list[str]:
+def _str_list(value, field: str, max_items: int, max_len: int = MAX_TEXT) -> list[str]:
     if not isinstance(value, list):
         raise BadInput(f"'{field}' must be a list of strings")
     items = []
@@ -39,7 +40,7 @@ def _str_list(value, field: str, max_items: int) -> list[str]:
             raise BadInput(f"'{field}' must be a list of strings")
         v = " ".join(v.split())
         if v:
-            items.append(v[:MAX_TEXT])
+            items.append(v[:max_len])
     if len(items) > max_items:
         raise BadInput(f"Please send at most {max_items} {field}")
     return items
@@ -146,8 +147,9 @@ def create_app(config: dict | None = None) -> Flask:
         if not isinstance(body, dict):
             raise BadInput("Send a JSON object like {\"ingredients\": [\"rice\", \"tomato\"]}")
         ingredients = _str_list(body.get("ingredients", []), "ingredients", MAX_INGREDIENTS)
+        ingredients, avoid = read_restrictions(ingredients, _opt_str(body, "diet"))
         if not ingredients:
-            raise BadInput("Add at least one ingredient.")
+            raise BadInput("Add at least one ingredient you have.")
         max_missing = body.get("max_missing")
         if max_missing is not None and (not isinstance(max_missing, int) or not 0 <= max_missing <= 50):
             raise BadInput("'max_missing' must be a whole number between 0 and 50")
@@ -157,10 +159,10 @@ def create_app(config: dict | None = None) -> Flask:
         q = Query(
             ingredients=ingredients,
             region=_opt_str(body, "region"), country=_opt_str(body, "country"),
-            course=_opt_str(body, "course"), diet=_opt_str(body, "diet"),
-            max_missing=max_missing, limit=limit,
+            course=_opt_str(body, "course"), diet=avoid.diet or _opt_str(body, "diet"),
+            max_missing=max_missing, limit=limit, avoid=avoid,
         )
-        return jsonify(recommender.recommend(q))
+        return jsonify(**recommender.recommend(q), avoiding=avoid.names(), diet=avoid.diet)
 
     @app.post("/api/tips")
     @limiter.limit("4 per minute; 30 per day")
@@ -169,18 +171,21 @@ def create_app(config: dict | None = None) -> Flask:
         if not isinstance(body, dict):
             raise BadInput("Send a JSON object")
         ingredients = _str_list(body.get("ingredients", []), "ingredients", MAX_INGREDIENTS)
-        ids = _str_list(body.get("recipe_ids", []), "recipe_ids", 4)
+        ids = _str_list(body.get("recipe_ids", []), "recipe_ids", 4, max_len=100)
         recipes_by_id = recommender.by_id
         if not ids or any(i not in recipes_by_id for i in ids):
             raise BadInput("Pick one to four recipes from the results")
-        names, _ = recommender.normalise(ingredients)
+        ingredients, avoid = read_restrictions(ingredients, _opt_str(body, "diet"))
+        # Only recognised foods reach the AI, so typed instructions never do.
+        names = [n for n in recommender.normalise(ingredients)[0] if recommender.is_food(n)]
         chosen = [recommender.card_for(i, ingredients) for i in ids]
         try:
-            notes, cached = assistant.notes(names, chosen)
+            notes, cached = assistant.notes(names, chosen, avoid)
         except BudgetExceeded as e:
             return jsonify(error=str(e)), 429
         except AIUnavailable as e:
             return jsonify(error=str(e)), 503
+        notes = make_safe(notes, {i: recipes_by_id[i] for i in ids}, names, avoid)
         return jsonify(notes=notes, cached=cached, model=assistant.model)
 
     return app

@@ -22,6 +22,7 @@ from pathlib import Path
 
 from app.africa import dish_country, find_country, find_region, region_of
 from app.ingredients import is_staple, known, parse_line
+from app.safety import allergens_in, breaks_diet
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
@@ -122,8 +123,14 @@ def load_raw() -> list[dict]:
     return [r for r in records if not r.get("error")]
 
 
-def diet_of(names: set[str]) -> list[str]:
-    """Only claim a diet when every ingredient is recognised (stock is assumed meat-based)."""
+def diet_of(names: set[str], text: str) -> list[str]:
+    """Only claim a diet when every ingredient is recognised (stock is assumed meat-based) and the
+    full original wording agrees, so "chicken bouillon" isn't vegan just because it's a stock cube."""
+    diets = _diet_of_names(names)
+    return [d for d in diets if not breaks_diet(text, d)]
+
+
+def _diet_of_names(names: set[str]) -> list[str]:
     if not all(known(n) for n in names):
         return []
     if not names & ANIMAL:
@@ -158,6 +165,8 @@ def build(raw: list[dict]) -> list[dict]:
                    or dish_country(f"{name} {subtitle or ''}"))
         region = region_of(country) or r.get("region_hint") or find_region(name, r.get("cuisine"), slug_text) or "Across Africa"
         all_names = {i["name"] for i in ingredients}
+        # every original line, including repeats that were merged above
+        all_text = "; ".join([name, *all_names, *(html.unescape(line) for line in r["ingredients"])])
         seen.add(key)
         out.append({
             "id": f"{re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')[:60]}-{hashlib.sha1(r['url'].encode()).hexdigest()[:6]}",
@@ -170,7 +179,8 @@ def build(raw: list[dict]) -> list[dict]:
             "servings": servings(r.get("yield")),
             "methods": r.get("method_tags", []),
             "keywords": [k.strip() for k in (r.get("keywords") or "").split(",") if k.strip() and len(k) < 40][:8],
-            "diet": diet_of(all_names),
+            "diet": diet_of(all_names, all_text),
+            "allergens": sorted(allergens_in(all_text)),
             "tags": r.get("tags", []),
             "ingredients": ingredients,
             "source": {

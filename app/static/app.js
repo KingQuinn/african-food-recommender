@@ -144,8 +144,10 @@ function render(data) {
     $("aiBox").hidden = true;
     return;
   }
+  const avoiding = data.avoiding?.length
+    ? ` Leaving out dishes that list ${data.avoiding.join(", ")}. Always check the full recipe if you have an allergy.` : "";
   const unknown = data.unrecognised?.length ? ` Not recognised: ${data.unrecognised.join(", ")}.` : "";
-  setStatus(`Top ${data.results.length} matches.${unknown}`);
+  setStatus(`Top ${data.results.length} matches.${avoiding}${unknown}`);
   box.replaceChildren(...data.results.map(card));
   $("aiBox").hidden = !state.aiEnabled;
   $("tipsButton").disabled = false;
@@ -197,7 +199,7 @@ async function getTips() {
   btn.disabled = true;
   $("aiOut").textContent = "Thinking…";
   try {
-    const { notes } = await api("/api/tips", { ingredients: state.ingredients, recipe_ids: top.map((r) => r.id) });
+    const { notes } = await api("/api/tips", { ingredients: state.ingredients, recipe_ids: top.map((r) => r.id), diet: $("diet").value || null });
     $("aiOut").textContent = `${notes.summary} (AI-generated; double-check before cooking.)`;
     for (const tip of notes.recipes || []) {
       const target = document.querySelector(`.card[data-id="${CSS.escape(tip.id)}"] .tip`);

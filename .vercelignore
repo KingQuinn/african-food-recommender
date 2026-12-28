@@ -5,3 +5,4 @@ requirements-dev.txt
 Dockerfile
 .dockerignore
 render.yaml
+evals
